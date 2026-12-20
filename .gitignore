@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+# Android Studio / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/*.iml
+*.apk
+*.aab
+# copias de seguridad de datos: nunca subir
+*.json
+!android/app/src/main/**/*.json
+.DS_Store
+# llaves de firma: nunca subir
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+.env

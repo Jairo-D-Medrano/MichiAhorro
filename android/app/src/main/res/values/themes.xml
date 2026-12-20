@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.MichiAhorro" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand</item>
+        <item name="colorPrimaryDark">@color/brand</item>
+        <item name="colorAccent">@color/brand</item>
+        <item name="android:statusBarColor">@color/brand</item>
+        <item name="android:navigationBarColor">@color/nav_bg</item>
+        <item name="android:windowBackground">@color/win_bg</item>
+    </style>
+
+    <style name="Theme.MichiAhorro" parent="Base.Theme.MichiAhorro" />
+</resources>
